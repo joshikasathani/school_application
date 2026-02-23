@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Apply for admission to Excel Academy. Fill out the admission form and join our community.">
+  <title>Admissions | Excel Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Excel <span>Academy</span></a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="admissions.html" class="active">Admissions</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Admissions</h1>
+        <p>Begin your journey with Excel Academy. Fill out the form below to apply for admission.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div style="max-width: 640px; margin: 0 auto;">
+          <div class="card">
+            <div class="card-body">
+              <h2 style="margin-bottom: 1rem;">Admission Application Form</h2>
+              <p style="margin-bottom: 1.5rem;">Please provide accurate information. Fields marked with * are required.</p>
+
+              <form id="admission-form" class="admission-form" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="admission-name">Full Name *</label>
+                    <input type="text" id="admission-name" name="name" placeholder="Enter full name" required autocomplete="name">
+                    <span class="error-message" id="admission-name-error" aria-live="polite"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="admission-email">Email Address *</label>
+                    <input type="email" id="admission-email" name="email" placeholder="your@email.com" required autocomplete="email">
+                    <span class="error-message" id="admission-email-error" aria-live="polite"></span>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="admission-phone">Phone Number *</label>
+                    <input type="tel" id="admission-phone" name="phone" placeholder="e.g. (555) 123-4567" required autocomplete="tel">
+                    <span class="error-message" id="admission-phone-error" aria-live="polite"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="admission-class">Class / Grade *</label>
+                    <select id="admission-class" name="class" required>
+                      <option value="">Select class</option>
+                      <option value="grade-1">Grade 1</option>
+                      <option value="grade-2">Grade 2</option>
+                      <option value="grade-3">Grade 3</option>
+                      <option value="grade-4">Grade 4</option>
+                      <option value="grade-5">Grade 5</option>
+                      <option value="grade-6">Grade 6</option>
+                      <option value="grade-7">Grade 7</option>
+                      <option value="grade-8">Grade 8</option>
+                      <option value="grade-9">Grade 9</option>
+                      <option value="grade-10">Grade 10</option>
+                    </select>
+                    <span class="error-message" id="admission-class-error" aria-live="polite"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="admission-message">Additional Information (optional)</label>
+                  <textarea id="admission-message" name="message" placeholder="Any additional details you would like to share..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-primary">Submit Application</button>
+                  <button type="reset" class="btn btn-outline" style="margin-left: 0.5rem;">Reset</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">Excel <span>Academy</span></div>
+          <p>Excel Academy is dedicated to providing quality education and building character in every student.</p>
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">𝕏</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>123 Education Lane<br>City, State 12345<br>Phone: (555) 123-4567</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Excel Academy. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
